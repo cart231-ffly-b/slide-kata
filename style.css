@@ -121,3 +121,6 @@ img { display: block; width: 100%; height: auto; }
   margin: 0;
   padding-inline-start: 1.3rem;
 }
+.site-footer { margin-top: 3rem; padding-block: 1.5rem; border-top: 1px solid var(--border, #ddd); font-size: .9rem; color: #555; }
+.site-footer a { color: inherit; }
+.site-footer p + p { margin-top: .4rem; }
